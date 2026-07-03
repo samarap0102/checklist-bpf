@@ -18,7 +18,8 @@ body{
 }
 
 .header{
-    background-color: rgba(8, 16, 56, 0.85);
+    /* background-color: rgba(8, 16, 56, 0.85); */
+    background-image: linear-gradient(to top right, var(--cor-azul-marinho) , var(--cor-azul-escuro), var(--cor-azul-escuro-secundario)); 
     padding: 30px 40px;
     display: flex;
     align-items: center;
@@ -33,8 +34,8 @@ body{
 }
 
 .title-top svg{
-    width: 40px;
-    height: 40px;
+    width: 50px;
+    height: 50px;
     color: var(--cor-branca);
     flex-shrink: 0;
 }
@@ -54,8 +55,8 @@ body{
 }
 
 .checklist{
-    background-color: rgba(255, 255, 255, 0.8);
-    border: 1px solid var(--cor-borda-suave);
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: 1px solid var(--cor-borda-suave); 
     border-radius: 20px;
     padding: 20px 25px;
     font-size: 0.9rem;
@@ -70,7 +71,7 @@ body{
 }
 
 .check-texto{
-    font-size: 0.9rem;
+    font-size: 1rem;
 }
 
 summary {
@@ -79,14 +80,18 @@ summary {
     cursor: pointer;
     font-weight: 600;
     font-size: 1rem;
-    border: 1px solid var(--cor-borda-padrao);
     background-color: var(--cor-borda-padrao);
-    border-radius: 5px;
+    border-radius: 10px;
     padding: 12px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 15px;    
+}
+
+summary:hover{
+    border: 1px solid var(--cor-cobre-claro);
+    background-color: rgba(242, 226, 218, 0.8);
 }
 
 summary::after {
@@ -95,7 +100,7 @@ summary::after {
 }
 
 details{
-    margin-bottom: 5px;
+    margin: 20px 0 0 0;
 }
 
 details[open] summary::after {
@@ -111,41 +116,48 @@ details[open] summary::after {
 
 .observacao label {
     padding-top: 10px;
-    font-size: 1rem;
+    font-size: 1.05rem;
     font-weight: 600;
-    padding-left: 12px;
 }
 
 textarea{
     width: 100%;
     height: 100px;
-    border: 1px solid var(--cor-borda-padrao);
+    border: 1px solid var(--cor-preta);
     border-radius: 5px;    
 }
 
 textarea:hover{
-    background-color: var(--cor-azul-bem-claro);
     border: 2px solid var(--cor-preta);
+    background-color: var(--cor-cinza-sutil);
     padding-left: 5px;
 }
 
 .btn-salvar-secao{
-    background-color: var(--cor-azul-claro-secundario);
+    background-color: var(--cor-preta);
     border: 1px solid #ccc;
-    color: var(--cor-preta);
-    border-radius: 8px;
-    font-size: 1rem;
-    padding: 8px 40px 8px 40px;
+    color: var(--cor-branca);
+    border-radius: 10px;
+    font-size: 1.1rem;
+    padding: 10px 20px 10px 20px;
     cursor: pointer;
     transition: 0.2s;
+    width: 15%;
 }
 
 .btn-salvar-secao:hover{
-    background-color: var(--cor-azul-pastel-claro);
+    background-color: var(--cor-cobre-claro);
+    color: var(--cor-preta)
 }
 
 .btn-salvar-secao:active{
      transform: scale(0.98);
+}
+
+.btn-salvar-secao svg{
+    padding-right: 10px;
+    width: 17px;
+    height: 17px;
 }
 
 .icon-inspecao{
@@ -164,7 +176,9 @@ textarea:hover{
     align-items: center;
     gap: 10px;
     padding-left: 20px;
-    border: 1px solid var(--cor-borda-suave);
+    border: 1px solid var(--cor-cinza-claro);
+    background-color: var(--cor-branca);
+    color: var(--cor-preta);
     border-radius: 5px;
 }
 
@@ -172,7 +186,8 @@ textarea:hover{
 .check-armazenamento:hover,
 .check-manipulacao:hover,
 .check-ambiente:hover {
-    background-color: var(--cor-azul-bem-claro);
+    background-color: rgba(242, 226, 218, 0.1);
+    color: var(--cor-preta);
 }
 
 .higiene-pessoal,
@@ -212,9 +227,9 @@ textarea:hover{
 }
 
 .btn-conforme{
-    background-color: var(--cor-fundo-btn-conforme);
-    border: 1px solid var(--cor-borda-btn-conforme);
-    color: var(--cor-texto-btn-conforme);
+    background-color: var(--cor-branca);
+    border: 1px solid var(--cor-verde);
+    color: var(--cor-verde);
     border-radius: 5px;
     padding: 5px 10px;
     opacity: 0.7;
@@ -235,9 +250,9 @@ textarea:hover{
 }
 
 .btn-nao-conforme{
-    background-color: var(--cor-fundo-btn-nao-conforme);
-    border: 1px solid var(--cor-borda-btn-nao-conforme);
-    color: var(--cor-texto-btn-nao-conforme);
+    background-color: var(--cor-branca);
+    border: 1px solid var(--cor-vermelho);
+    color: var(--cor-vermelho);
     border-radius: 5px;
     padding: 5px 10px;
     opacity: 0.7;
@@ -257,11 +272,34 @@ textarea:hover{
     transform: scale(0.98);
 }
 
+.btn-nao-se-aplica{
+    background-color: var(--cor-branca);
+    border: 1px solid var(--cor-azul-marinho);
+    color: var(--cor-azul-marinho);
+    border-radius: 5px;
+    padding: 5px 10px;
+    opacity: 0.7;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-nao-se-aplica:hover{
+    background-color:  rgba(0, 0, 100, 0.7);
+    border: 1px solid var(--cor-preta);
+    color: var(--cor-branca);
+    opacity:0.8;
+}
+
+.btn-nao-se-aplica:active{
+    transform: scale(0.98);
+}
+
 .container-salvar{
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-top: 50px;
+    margin-top: 20px;
     padding: 10px;
 }
 

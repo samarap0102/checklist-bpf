@@ -24,14 +24,15 @@ body {
     align-items: center;
     justify-content: center;
     gap: 20px;
-    background-color: rgba(8, 16, 56, 0.85);
+    /* background-color: rgba(8, 16, 56, 0.85); */
+    background-image: linear-gradient(to top right, var(--cor-azul-marinho) , var(--cor-azul-escuro), var(--cor-azul-escuro-secundario)); 
     padding: 25px 40px;
     border-bottom: 2px solid #eee;
 }
 
 .icon-header svg {
-    width: 40px;
-    height: 40px;
+    width: 45px;
+    height: 45px;
     color: var(--cor-branca);
     flex-shrink: 0;
 }

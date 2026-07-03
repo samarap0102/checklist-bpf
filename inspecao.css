@@ -26,7 +26,8 @@ body{
 }
 
 .header{
-    background-color:  rgba(8, 16, 56, 0.85);
+    /* background-color:  rgba(8, 16, 56, 0.85); */
+    background-image: linear-gradient(to top right, var(--cor-azul-marinho) , var(--cor-azul-escuro), var(--cor-azul-escuro-secundario));  
     color: var(--cor-branca);
     padding: 30px;
     border-bottom: 2px solid var(--cor-borda-suave);
@@ -42,8 +43,8 @@ body{
 }
 
 .title-top svg{
-    width: 40px;
-    height: 40px;
+    width: 45px;
+    height: 45px;
     color: var(--cor-branca);
     flex-shrink: 0;
 }

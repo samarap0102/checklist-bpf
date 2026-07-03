@@ -5,6 +5,9 @@
 
 /*CORES*/
 --cor-preta: rgba(0, 0, 0, 1);
+--cor-vermelho:  rgb(198, 40, 40);
+--cor-cinza-claro: rgb(191, 191, 191);
+--cor-cinza-sutil: rgba(0, 0, 0, 0.08);
 --cor-branca: rgb(255, 255, 255);
 --cor-azul: rgb(0, 0, 180);
 --cor-azul-pastel: rgb(120, 170, 255);
@@ -14,6 +17,7 @@
 --cor-azul-escuro: rgb(0, 0, 100);
 --cor-azul-escuro-secundario: rgb(0, 0, 120);
 --cor-azul-petroleo: rgb(20, 108, 122);
+--cor-verde:  rgb(46, 125, 50);
 --cor-verde-azulado: rgb(0, 128, 128);
 --cor-verde-agua: rgb(230, 244, 241);
 --cor-azul-claro: rgb(210, 240, 250);
