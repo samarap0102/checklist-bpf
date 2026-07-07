@@ -125,12 +125,13 @@ textarea{
     height: 100px;
     border: 1px solid var(--cor-preta);
     border-radius: 5px;    
+    padding-left: 15px;
 }
 
 textarea:hover{
     border: 2px solid var(--cor-preta);
     background-color: var(--cor-cinza-sutil);
-    padding-left: 5px;
+    padding-left: 15px;
 }
 
 .btn-salvar-secao{
@@ -329,8 +330,8 @@ textarea:hover{
 .rodape {
     margin-top: auto;
     padding: 12px;
-    background-color: var(--cor-fundo-rodape);
-    border: 1px solid var(--cor-borda-padrao);
+    background-color: var(--cor-branca);
+    border: 2px solid var(--cor-borda-padrao);
     border-radius: 10px;
     text-align: center;
 }
@@ -340,17 +341,13 @@ textarea:hover{
     justify-content: center;
     align-items: center;
     gap: 6px;
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     color: var(--cor-texto-rodape);
     font-weight: 500;
 }
 
-.rodape-conteudo span {
-    transition: 0.2s ease;
-}
-
 .rodape-conteudo span:hover {
-    color: var(--cor-texto-rodape-hover);
+    color: var(--cor-cobre);
 }
 
 @media (max-width: 1100px) {
