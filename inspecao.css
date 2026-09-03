@@ -112,6 +112,11 @@ body{
     margin-top: 5px;
 }
 
+.info-item input {
+    border: 1px solid var(--cor-azul-marinho);
+    background-color: var(--cor-branco-neve);
+}
+
 .info-content {
     display: flex;
     flex-direction: column;
@@ -157,7 +162,61 @@ body{
 }
 
 
-@media (max-width: 1200px){
+@media (max-width: 480px) {
+
+    body{
+        background-image: url(src/images/fire.jpg);    
+    }
+
+    .container{
+        margin-top: 200px;
+        width: 400px;
+        height: 480px; 
+        background-color: var(--cor-branca);
+    }
+
+    .header{
+        padding: 15px;
+    }
+
+    .informacoes{
+        background-color: var(--cor-branca);
+        padding: 10px;
+    }
+
+    .informacoes h2{
+        background-color: var(--cor-branca);
+        padding-top: 10px;
+    }
+
+    .icon-inspecao svg{
+        background-color: var(--cor-cobre-claro-secundario);
+        color: var(--cor-cobre);
+        border-radius: 50%;
+        width: 15px;
+        height: 15px;
+        margin: 2px;
+    }
+
+     .info-item {
+        padding: 10px;
+        background-color: var(--cor-branca);
+        border: none;
+    }
+
+    .info-item label{
+        font-size: 0.9rem;
+    }
+
+    .info-item input{
+        padding: 5px;
+    }
+
+    .title-top svg{
+        width: 30px;
+        height: 30px;
+        color: var(--cor-branca);
+    }
 
     .title h1{
         font-size: 1rem;
@@ -166,6 +225,38 @@ body{
 
     .title p{
         font-size: 0.9rem;
+    }
+
+    .info-container{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .info-content{
+        font-size: 0.8rem;
+    }
+
+    .informacoes h2 {
+        font-size: 0.9rem;
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+
+    .btn-inspecao{
+        /* margin-top: 10px; */
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 1200px){
+
+    .title h1{
+        font-size: 1rem;
+        font-weight: 800;
+    }
+
+    .title p{
+        font-size: 0.8rem;
     }
 
     .info-container{

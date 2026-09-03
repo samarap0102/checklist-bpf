@@ -329,7 +329,7 @@ textarea:hover{
 
 .rodape {
     margin-top: auto;
-    padding: 12px;
+    padding: 8px;
     background-color: var(--cor-branca);
     border: 2px solid var(--cor-borda-padrao);
     border-radius: 10px;
@@ -341,7 +341,7 @@ textarea:hover{
     justify-content: center;
     align-items: center;
     gap: 6px;
-    font-size: 0.95rem;
+    font-size: 0.87rem;
     color: var(--cor-texto-rodape);
     font-weight: 500;
 }
