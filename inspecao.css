@@ -26,7 +26,6 @@ body{
 }
 
 .header{
-    /* background-color:  rgba(8, 16, 56, 0.85); */
     background-image: linear-gradient(to top right, var(--cor-azul-marinho) , var(--cor-azul-escuro), var(--cor-azul-escuro-secundario));  
     color: var(--cor-branca);
     padding: 30px;
@@ -80,8 +79,8 @@ body{
 
 .icon-inspecao svg{
     color: var(--cor-cobre);
-    width: 20px;
-    height: 20px;
+    width: 18.5px;
+    height: 18.px;
     margin: 2px;
 }
 

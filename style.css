@@ -327,6 +327,25 @@ textarea:hover{
     transform: scale(0.98);
 }
 
+
+.btn-conforme.selecionado {
+    background-color: var(--cor-verde);
+    color: var(--cor-branca);
+    opacity: 1;
+}
+
+.btn-nao-conforme.selecionado {
+    background-color: var(--cor-vermelho);
+    color: var(--cor-branca);
+    opacity: 1;
+}
+
+.btn-nao-se-aplica.selecionado {
+    background-color: var(--cor-azul-marinho);
+    color: var(--cor-branca);
+    opacity: 1;
+}
+
 .rodape {
     margin-top: auto;
     padding: 8px;
